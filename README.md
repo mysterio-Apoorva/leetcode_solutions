@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0832-flipping-an-image](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0832-flipping-an-image) |
 | [0860-lemonade-change](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0877-stone-game) |
 | [0942-di-string-match](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0942-di-string-match) |
@@ -288,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0680-valid-palindrome-ii) |
+| [0832-flipping-an-image](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0832-flipping-an-image) |
 | [0876-middle-of-the-linked-list](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0942-di-string-match](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0942-di-string-match) |
 | [0977-squares-of-a-sorted-array](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0067-add-binary) |
+| [0832-flipping-an-image](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0832-flipping-an-image) |
 | [1260-shift-2d-grid](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/1260-shift-2d-grid) |
 | [1929-concatenation-of-array](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -455,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0048-rotate-image) |
+| [0832-flipping-an-image](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0832-flipping-an-image) |
 | [1260-shift-2d-grid](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/1260-shift-2d-grid) |
 | [1572-matrix-diagonal-sum](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/1572-matrix-diagonal-sum) |
 ## Bit Manipulation
@@ -468,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0338-counting-bits) |
 | [0645-set-mismatch](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0645-set-mismatch) |
+| [0832-flipping-an-image](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0832-flipping-an-image) |
 ## Greedy
 |  |
 | ------- |
