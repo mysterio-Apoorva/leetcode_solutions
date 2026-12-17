@@ -3,7 +3,7 @@ public:
     int lengthOfLongestSubstring(string s) {
         if (s.size() == 1)
             return 1;
-            if(s.empty())
+        if (s.empty())
             return 0;
         unordered_map<char, int> mp;
         int l = 0;
@@ -16,7 +16,7 @@ public:
                 mp[s[l]]--;
                 l++;
             }
-            length = max(length, r - l+1);
+            length = max(length, r - l + 1);
             r++;
         }
         return length;
