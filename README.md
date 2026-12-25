@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0492-construct-the-rectangle](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0492-construct-the-rectangle) |
 | [0598-range-addition-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0728-self-dividing-numbers) |
 | [0754-reach-a-number](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0754-reach-a-number) |
 | [0836-rectangle-overlap](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0836-rectangle-overlap) |
@@ -487,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0338-counting-bits) |
 | [0645-set-mismatch](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0832-flipping-an-image) |
 ## Greedy
 |  |
@@ -698,6 +700,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0672-bulb-switcher-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -757,4 +760,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0672-bulb-switcher-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
