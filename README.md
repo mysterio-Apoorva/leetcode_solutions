@@ -707,6 +707,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0543-diameter-of-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0543-diameter-of-binary-tree) |
@@ -755,6 +756,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0110-balanced-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
@@ -767,6 +769,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0110-balanced-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
@@ -777,6 +780,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0112-path-sum](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0112-path-sum) |
 | [0672-bulb-switcher-ii](https://github.com/mysterio-Apoorva/leetcode_solutions/tree/master/0672-bulb-switcher-ii) |
 ## DP on Trees
 |  |
